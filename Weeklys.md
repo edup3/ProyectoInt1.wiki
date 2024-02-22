@@ -11,7 +11,7 @@ What are you going to do this week?:
 Are there any obstacles in the way?:
 
 
-* Eduaedo:
+* Eduardo:
 
 What did you do last week?:
 
@@ -39,7 +39,7 @@ What are you going to do this week?:
 Are there any obstacles in the way?:
 
 
-* Eduaedo:
+* Eduardo:
 
 What did you do last week?:
 
@@ -66,7 +66,7 @@ What are you going to do this week?:
 Are there any obstacles in the way?:
 
 
-* Eduaedo:
+* Eduardo:
 
 What did you do last week?:
 
@@ -93,7 +93,7 @@ What are you going to do this week?:
 Are there any obstacles in the way?:
 
 
-* Eduaedo:
+* Eduardo:
 
 What did you do last week?:
 
