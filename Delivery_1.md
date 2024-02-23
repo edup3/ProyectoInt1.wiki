@@ -55,19 +55,24 @@ Sample input/output formats, user survey results, and descriptions of the proble
 * **Health Assessment Results:** The purpose is to give users potential diagnoses, medical centers where they could be treated, and if they want, the system could schedule medical appointments. This will be displayed on the web application interface after the user enters their symptoms.
 
 ### 3.2 Functions
-* **FR01:** The system must be able to interact with the user.
-* **FR02:** The system must provide the user with contact information on where to find the recommended medical care.
-* **FR03:** The system must be able to give the user accurate diagnosis depending on their symptoms, without dismissing the need for professional medical attention.
-* **FR04:** The system must be able to understand the user's symptoms.
-* **FR05:** Users should be able to track and review historical health assessments and recommendations.
+* **FR01:** The system must identify potential conditions or diagnosis based on the input provided by the user.
+* **FR02**: The system must provide the user with contact information on where to find the recommended medical care.
+* **FR03**: The system must provide real-time feedback to users during the interaction.
+* **FR04:** The system must use AI algorithms to understand and analyze the user's symptoms.
+* **FR05**: Users should be able review historical health assessments and recommendations.
+* **FR06:** The system should incorporate accessibility features so that users with disabilities can use it.
+* **FR07:** The system must provide contextual guidance to users during the symptom input process, ensuring clarity and understanding.
+* **FR08:** The system should help users schedule appointments with doctors based on their diagnosis.
+* **FR09:** The system should provide users with personalized health education content based on their diagnosis, promoting good decision-making.
+* **FR10:** The system must integrate with emergency response services, allowing users to quickly access emergency assistance when needed.
+* **FR11:** The system should include a user-friendly feedback mechanism, allowing users to provide comments on the accuracy of health assessments.
+* **FR12:** The system must provide a user registration process for new users and authentication for existing users.
 
 ### 3.3 Usability Requirements
-* **UR01:** The system could offer to schedule medical appointments for the user. 
-* **UR02:** The system shall be able to support user authentication.  
-* **UR03:** The admin should be able to inspect the conversations between the chatbot and the users.  
-* **UR04:** The user interface should be intuitive, user-friendly, and accessible to individuals.    
-* **UR05:** The system should provide the user with the option to chat with a real doctor instead of the chatbot.
-* **UR06:** The system should provide the user with the option for a real doctor to check the conversation with the chatbot.
+* **UR01:** The admin should be able to inspect the conversations between the chatbot and the users.  
+* **UR02:** The user interface should be intuitive, user-friendly, and accessible to individuals.    
+* **UR03:** The system should allow the user to chat with a real doctor instead of the chatbot.
+* **UR04:** The system should provide the user with the option for a real doctor to check the conversation with the chatbot.
 
 ### 3.4 Performance Requirements
 * **PR01:** The system should be able to be used by multiple users simultaneously.
