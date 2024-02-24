@@ -95,7 +95,7 @@
 
 **What should we continue to do?:**
 
-**What should we start doing?:** Focus more on the code and do the courseon Large Language Models with Semantic Search.
+**What should we start doing?:** Focus more on the code and do the course on Large Language Models with Semantic Search.
 
 **What should we stop doing?:**
 
