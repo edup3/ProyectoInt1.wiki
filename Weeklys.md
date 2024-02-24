@@ -19,13 +19,16 @@
 
 **Are there any obstacles in the way?:**
 
+
 * **Natalia:**
 
-**What did you do last week?:** Fill the requirements template.
+**What did you do last week?:** Past weeks we made the product vision, product vision board and we filled the requirements template.
 
-**What are you going to do this week?:** Practice Django, git, and github.
+**What are you going to do this week?:** Make the Django, git, and github workshop.
 
 **Are there any obstacles in the way?:** No.
+
+--------------------------------------------------------------------------------
 
 **What should we continue to do?:** Practice and do the first delivery.
 
@@ -52,13 +55,16 @@
 
 **Are there any obstacles in the way?:**
 
+
 * **Natalia:**
 
-**What did you do last week?:**
+**What did you do last week?:** Learnt more about Django, git and github.
 
-**What are you going to do this week?:** Start Delivery's 1 wiki
+**What are you going to do this week?:** Start Delivery's 1 wiki and make the elevator pitch.
 
 **Are there any obstacles in the way?**: No.
+
+--------------------------------------------------------------------------------
 
 **What should we continue to do?:**
 
@@ -85,13 +91,16 @@
 
 **Are there any obstacles in the way?:**
 
+
 * **Natalia:**
 
-**What did you do last week?:**
+**What did you do last week?:** Work on the first delivery.
 
 **What are you going to do this week?:** Recieve feedback on our first delivery and fix everything.
 
-**Are there any obstacles in the way?:**
+**Are there any obstacles in the way?:** No.
+
+--------------------------------------------------------------------------------
 
 **What should we continue to do?:**
 
