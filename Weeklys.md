@@ -35,7 +35,7 @@
 
 ### Week 4
 
-* ** Alejandro:**
+* **Alejandro:**
 
 **What did you do last week?:**
 
@@ -44,7 +44,7 @@
 **Are there any obstacles in the way?:**
 
 
-*** Eduardo:**
+* **Eduardo:**
 
 **What did you do last week?:**
 
