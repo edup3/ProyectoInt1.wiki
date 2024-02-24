@@ -27,7 +27,7 @@ What are you going to do this week?: Practice Django, git, and github.
 
 Are there any obstacles in the way?: No.
 
-What should we continue to do?:
+What should we continue to do?: Practice and do the first delivery.
 
 What should we start doing?:
 
@@ -89,13 +89,13 @@ Are there any obstacles in the way?:
 
 What did you do last week?:
 
-What are you going to do this week?:
+What are you going to do this week?: Recieve feedback on our first delivery and fix everything.
 
 Are there any obstacles in the way?:
 
 What should we continue to do?:
 
-What should we start doing?:
+What should we start doing?: Focus more on the code and do the courseon Large Language Models with Semantic Search.
 
 What should we stop doing?:
 
