@@ -67,6 +67,8 @@ Sample input/output formats, user survey results, and descriptions of the proble
 * **FR10:** The system must integrate with emergency response services, allowing users to quickly access emergency assistance when needed.
 * **FR11:** The system should include a user-friendly feedback mechanism, allowing users to provide comments on the accuracy of health assessments.
 * **FR12:** The system must provide a user registration process for new users and authentication for existing users.
+* **FR12:** The system must have an user friendly UI for interacting with the ChatBot
+
 
 ### 3.3 Usability Requirements
 * **UR01:** The admin should be able to inspect the conversations between the chatbot and the users.  
