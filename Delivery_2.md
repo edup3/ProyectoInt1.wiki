@@ -14,4 +14,5 @@
 
 ## 5. Project Management
 [Backlog](https://github.com/users/edup3/projects/3/views/1)
+[Weeklys](https://github.com/edup3/ProyectoInt1/wiki/Weeklys)
 
