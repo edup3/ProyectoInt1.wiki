@@ -110,7 +110,185 @@
 
 ## Delivery 2
 
-
 ### Week 5
 
-### Week 5
+* **Alejandro:**
+
+**What did you do last week?:**
+
+**What are you going to do this week?:**
+
+**Are there any obstacles in the way?:**
+
+
+* **Eduardo:**
+
+**What did you do last week?:**
+
+**What are you going to do this week?:**
+
+**Are there any obstacles in the way?:**
+
+
+* **Natalia:**
+
+**What did you do last week?:** 
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+--------------------------------------------------------------------------------
+
+**What should we continue to do?:**
+
+**What should we start doing?:**
+
+**What should we stop doing?:**
+
+
+### Week 6
+
+* **Alejandro:**
+
+**What did you do last week?:**
+
+**What are you going to do this week?:**
+
+**Are there any obstacles in the way?:**
+
+
+* **Eduardo:**
+
+**What did you do last week?:**
+
+**What are you going to do this week?:**
+
+**Are there any obstacles in the way?:**
+
+
+* **Natalia:**
+
+**What did you do last week?:** 
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+--------------------------------------------------------------------------------
+
+**What should we continue to do?:**
+
+**What should we start doing?:**
+
+**What should we stop doing?:**
+
+### Week 7
+
+* **Alejandro:**
+
+**What did you do last week?:**
+
+**What are you going to do this week?:**
+
+**Are there any obstacles in the way?:**
+
+
+* **Eduardo:**
+
+**What did you do last week?:**
+
+**What are you going to do this week?:**
+
+**Are there any obstacles in the way?:**
+
+
+* **Natalia:**
+
+**What did you do last week?:** 
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+--------------------------------------------------------------------------------
+
+**What should we continue to do?:**
+
+**What should we start doing?:**
+
+**What should we stop doing?:**
+
+### Week 8
+
+* **Alejandro:**
+
+**What did you do last week?:**
+
+**What are you going to do this week?:**
+
+**Are there any obstacles in the way?:**
+
+
+* **Eduardo:**
+
+**What did you do last week?:**
+
+**What are you going to do this week?:**
+
+**Are there any obstacles in the way?:**
+
+
+* **Natalia:**
+
+**What did you do last week?:** 
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+--------------------------------------------------------------------------------
+
+**What should we continue to do?:**
+
+**What should we start doing?:**
+
+**What should we stop doing?:**
+
+### Week 9
+
+* **Alejandro:**
+
+**What did you do last week?:**
+
+**What are you going to do this week?:**
+
+**Are there any obstacles in the way?:**
+
+
+* **Eduardo:**
+
+**What did you do last week?:**
+
+**What are you going to do this week?:**
+
+**Are there any obstacles in the way?:**
+
+
+* **Natalia:**
+
+**What did you do last week?:** 
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+--------------------------------------------------------------------------------
+
+**What should we continue to do?:**
+
+**What should we start doing?:**
+
+**What should we stop doing?:**
+
+## Delivery 3
