@@ -1,6 +1,7 @@
 ## 1. Architecture & Data
 
 ### 1.1 Deployment Diagram
+<img width="494" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/1349f1dd-edcd-4f84-9b92-e9d191245f60">
 
 ### 1.2 Component Diagram
 
