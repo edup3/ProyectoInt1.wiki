@@ -196,11 +196,11 @@
 
 * **Eduardo:**
 
-**What did you do last week?:**
+**What did you do last week?:** Work on the design of the web page
 
-**What are you going to do this week?:**
+**What are you going to do this week?:** Research on how the app will work
 
-**Are there any obstacles in the way?:**
+**Are there any obstacles in the way?:** No
 
 
 * **Natalia:**
@@ -213,9 +213,9 @@
 
 --------------------------------------------------------------------------------
 
-**What should we continue to do?:**
+**What should we continue to do?:** Continue working on the functionality of the app
 
-**What should we start doing?:**
+**What should we start doing?:** Researching about what APIs can we use for the chatbot
 
 **What should we stop doing?:**
 
