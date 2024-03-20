@@ -89,7 +89,7 @@
 
 **What are you going to do this week?:** Present our project to the class.
 
-**Are there any obstacles in the way?:**No.
+**Are there any obstacles in the way?:** No.
 
 
 * **Natalia:**
