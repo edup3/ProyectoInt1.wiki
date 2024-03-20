@@ -6,6 +6,7 @@
 ### 1.2 Component Diagram
 
 ### 1.3 Data Model
+<img width="857" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/32b563e7-8bdd-4e0a-8ec5-eec085bb3011">
 
 ## 2. Mockups
 
