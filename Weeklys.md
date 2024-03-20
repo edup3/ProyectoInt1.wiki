@@ -2,13 +2,13 @@
 
 ### Week 3
 
-* **Alejandro:**
+* **Alejandro:** 
 
-**What did you do last week?:**
+**What did you do last week?:** Working on the planning of the project and the requirements template.
 
-**What are you going to do this week?:**
+**What are you going to do this week?:** Learn about git and practice Django.
 
-**Are there any obstacles in the way?:**
+**Are there any obstacles in the way?:** No.
 
 
 * **Eduardo:**
@@ -32,19 +32,19 @@
 
 **What should we continue to do?:** Practice and do the first delivery.
 
-**What should we start doing?:**
+**What should we start doing?:** Work on the server home page.
 
-**What should we stop doing?:**
+**What should we stop doing?:** Define the general idea of the project.
 
 ### Week 4
 
 * **Alejandro:**
 
-**What did you do last week?:**
+**What did you do last week?:** Learn more about Django and HTML Basics.
 
-**What are you going to do this week?:**
+**What are you going to do this week?:** Work on the project wiki and prepare the presentation.
 
-**Are there any obstacles in the way?:**
+**Are there any obstacles in the way?:** No.
 
 
 * **Eduardo:**
@@ -66,21 +66,21 @@
 
 --------------------------------------------------------------------------------
 
-**What should we continue to do?:**
+**What should we continue to do?:** Define all functional requirements.
 
-**What should we start doing?:**
+**What should we start doing?:** Define the Delivery's 1 wiki and set an elevator pitch.
 
-**What should we stop doing?:**
+**What should we stop doing?:** Modify the product vision.
 
 ### Week 5
 
 * **Alejandro:**
 
-**What did you do last week?:**
+**What did you do last week?:** Worked on the project wiki and prepared the presentation.
 
-**What are you going to do this week?:**
+**What are you going to do this week?:** Present the project to the class and fix the possible issues.
 
-**Are there any obstacles in the way?:**
+**Are there any obstacles in the way?:** Some functional requirements need to be defined.
 
 
 * **Eduardo:**
@@ -96,17 +96,17 @@
 
 **What did you do last week?:** Work on the first delivery.
 
-**What are you going to do this week?:** Recieve feedback on our first delivery and fix everything.
+**What are you going to do this week?:** Receive feedback on our first delivery and fix everything.
 
 **Are there any obstacles in the way?:** No.
 
 --------------------------------------------------------------------------------
 
-**What should we continue to do?:**
+**What should we continue to do?:** Working on the project wiki and complete the delivery requirements.
 
 **What should we start doing?:** Focus more on the code and do the course on Large Language Models with Semantic Search.
 
-**What should we stop doing?:**
+**What should we stop doing?:** Modify the requirements.
 
 ## Delivery 2
 
@@ -115,16 +115,16 @@
 
 * **Alejandro:**
 
-**What did you do last week?:**
+**What did you do last week?:** Presented the project in class.
 
-**What are you going to do this week?:**
+**What are you going to do this week?:** Research about the diagrams for the second workshop.
 
-**Are there any obstacles in the way?:**
+**Are there any obstacles in the way?:** The template for the second delivery is missing.
 
 
 * **Eduardo:**
 
-**What did you do last week?:** Present and recieve feedback on our project.
+**What did you do last week?:** Present and receive feedback on our project.
 
 **What are you going to do this week?:** Work on the second workshop.
 
@@ -151,11 +151,11 @@
 
 * **Alejandro:**
 
-**What did you do last week?:**
+**What did you do last week?:** Work on the identification of project components.
 
-**What are you going to do this week?:**
+**What are you going to do this week?:** Develop the component diagram.
 
-**Are there any obstacles in the way?:**
+**Are there any obstacles in the way?:** Depending on the vision of the project, some components could be omitted.
 
 
 * **Eduardo:**
@@ -187,11 +187,11 @@
 
 * **Alejandro:**
 
-**What did you do last week?:**
+**What did you do last week?:** Learned about bootstrap basics and Django database implementations, designed component diagram.
 
-**What are you going to do this week?:**
+**What are you going to do this week?:**  Refine component diagram, work on the branch implementations.
 
-**Are there any obstacles in the way?:**
+**Are there any obstacles in the way?:** No.
 
 
 * **Eduardo:**
@@ -223,11 +223,11 @@
 
 * **Alejandro:**
 
-**What did you do last week?:**
+**What did you do last week?:** Refined component diagrams, researched API topics.
 
-**What are you going to do this week?:**
+**What are you going to do this week?:** Researching API implementation for the chatbot, create a branch for testing.
 
-**Are there any obstacles in the way?:**
+**Are there any obstacles in the way?:** Lack of previous experience.
 
 
 * **Eduardo:**
@@ -249,9 +249,9 @@
 
 --------------------------------------------------------------------------------
 
-**What should we continue to do?:**
+**What should we continue to do?:** 
 
-**What should we start doing?:**
+**What should we start doing?:** Developing the mockup
 
 **What should we stop doing?:**
 
