@@ -13,11 +13,11 @@
 
 * **Eduardo:**
 
-**What did you do last week?:**
+**What did you do last week?:** Worked on the product vision board and planning of the project.
 
-**What are you going to do this week?:**
+**What are you going to do this week?:** Work and study django,git and github based on the workshop.
 
-**Are there any obstacles in the way?:**
+**Are there any obstacles in the way?:** No.
 
 
 * **Natalia:**
@@ -49,11 +49,11 @@
 
 * **Eduardo:**
 
-**What did you do last week?:**
+**What did you do last week?:** Practice django,git and github.
 
-**What are you going to do this week?:**
+**What are you going to do this week?:** Work on the projects wiki and backlog and prepare the presentation.
 
-**Are there any obstacles in the way?:**
+**Are there any obstacles in the way?:** No.
 
 
 * **Natalia:**
@@ -85,11 +85,11 @@
 
 * **Eduardo:**
 
-**What did you do last week?:**
+**What did you do last week?:** Completed the project wiki and backlog for the first delivery.
 
-**What are you going to do this week?:**
+**What are you going to do this week?:** Present our project to the class.
 
-**Are there any obstacles in the way?:**
+**Are there any obstacles in the way?:**No.
 
 
 * **Natalia:**
@@ -124,16 +124,16 @@
 
 * **Eduardo:**
 
-**What did you do last week?:**
+**What did you do last week?:** Present and recieve feedback on our project.
 
-**What are you going to do this week?:**
+**What are you going to do this week?:** Work on the second workshop.
 
-**Are there any obstacles in the way?:**
+**Are there any obstacles in the way?:** No.
 
 
 * **Natalia:**
 
-**What did you do last week?:** 
+**What did you do last week?:** Present our project to the class.
 
 **What are you going to do this week?:** Work on the frontend workshop.
 
@@ -160,20 +160,20 @@
 
 * **Eduardo:**
 
-**What did you do last week?:**
+**What did you do last week?:** Learn about bootstrap and frontend development.
 
-**What are you going to do this week?:**
+**What are you going to do this week?:** Define the style and design of the project.
 
-**Are there any obstacles in the way?:**
+**Are there any obstacles in the way?:** No.
 
 
 * **Natalia:**
 
-**What did you do last week?:** 
+**What did you do last week?:** Learn about bootstrap and frontend development.
 
-**What are you going to do this week?:** 
+**What are you going to do this week?:** Make the prototypes of the web page.
 
-**Are there any obstacles in the way?:** 
+**Are there any obstacles in the way?:** No.
 
 --------------------------------------------------------------------------------
 
@@ -205,11 +205,11 @@
 
 * **Natalia:**
 
-**What did you do last week?:** 
+**What did you do last week?:** Finished the mockups for the landing page of our project.
 
-**What are you going to do this week?:** 
+**What are you going to do this week?:** Continue adding mora mockups of the entire project
 
-**Are there any obstacles in the way?:** 
+**Are there any obstacles in the way?:** No.
 
 --------------------------------------------------------------------------------
 
@@ -232,20 +232,20 @@
 
 * **Eduardo:**
 
-**What did you do last week?:**
+**What did you do last week?:** Defined the design of the project.
 
-**What are you going to do this week?:**
+**What are you going to do this week?:** Present the new advancements of the project to the class.
 
-**Are there any obstacles in the way?:**
+**Are there any obstacles in the way?:** No.
 
 
 * **Natalia:**
 
-**What did you do last week?:** 
+**What did you do last week?:** Finished making the mockups for our web page.
 
-**What are you going to do this week?:** 
+**What are you going to do this week?:** Present our second delivery to the class.
 
-**Are there any obstacles in the way?:** 
+**Are there any obstacles in the way?:** No.
 
 --------------------------------------------------------------------------------
 
