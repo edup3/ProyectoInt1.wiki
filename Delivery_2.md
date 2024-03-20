@@ -13,6 +13,8 @@
 <img width="696" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/ac15783d-0f1c-4c10-a063-46b4e74f0081">
 <img width="722" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/1cede2fc-4d05-4d61-bc8a-88e1c06b1b11">
 <img width="693" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/730e22e4-a719-450f-9e3a-78b518837c28">
+
+
 [Mockup](https://www.figma.com/file/YZc1UricKS5cTZ33nD6T7y/bAImax?type=design&node-id=0%3A1&mode=design&t=6Gim0yMTY437USiu-1)
 
 ## 3. Repository
