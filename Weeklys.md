@@ -1,4 +1,4 @@
-## Delivey 1
+## Delivery 1
 
 ### Week 3
 
@@ -49,7 +49,7 @@
 
 * **Eduardo:**
 
-**What did you do last week?:** Practice django,git and github.
+**What did you do last week?:** Practice django, git and github.
 
 **What are you going to do this week?:** Work on the projects wiki and backlog and prepare the presentation.
 
@@ -135,17 +135,17 @@
 
 **What did you do last week?:** Present our project to the class.
 
-**What are you going to do this week?:** Work on the frontend workshop.
+**What are you going to do this week?:** Work on the fronted workshop.
 
 **Are there any obstacles in the way?:** No.
 
 --------------------------------------------------------------------------------
 
-**What should we continue to do?:**
+**What should we continue to do?:** Working on the front-end workshop.
 
-**What should we start doing?:**
+**What should we start doing?:** Developing back-end functionalities.
 
-**What should we stop doing?:**
+**What should we stop doing?:** Fixing the first delivery and workshop.
 
 ### Week 7
 
@@ -160,7 +160,7 @@
 
 * **Eduardo:**
 
-**What did you do last week?:** Learn about bootstrap and frontend development.
+**What did you do last week?:** Learn about bootstrap and front-end  development.
 
 **What are you going to do this week?:** Define the style and design of the project.
 
@@ -169,7 +169,7 @@
 
 * **Natalia:**
 
-**What did you do last week?:** Learn about bootstrap and frontend development.
+**What did you do last week?:** Learn about bootstrap and front-end development.
 
 **What are you going to do this week?:** Make the prototypes of the web page.
 
@@ -177,11 +177,11 @@
 
 --------------------------------------------------------------------------------
 
-**What should we continue to do?:**
+**What should we continue to do?:**  Testing the prototypes.
 
-**What should we start doing?:**
+**What should we start doing?:** Preparing the delivery 2 and the elevator pitch.
 
-**What should we stop doing?:**
+**What should we stop doing?:** Modifying the database diagram.
 
 ### Week 8
 
@@ -213,11 +213,11 @@
 
 --------------------------------------------------------------------------------
 
-**What should we continue to do?:** Continue working on the functionality of the app
+**What should we continue to do?:** Continue working on the functionality of the app.
 
 **What should we start doing?:** Researching about what APIs can we use for the chatbot
 
-**What should we stop doing?:**
+**What should we stop doing?:** Modify the requirements.
 
 ### Week 9
 
@@ -241,7 +241,7 @@
 
 * **Natalia:**
 
-**What did you do last week?:** Finished making the mockups for our web page.
+**What did you do last week?:** Finished making the mock-ups for our web page.
 
 **What are you going to do this week?:** Present our second delivery to the class.
 
@@ -251,8 +251,8 @@
 
 **What should we continue to do?:** 
 
-**What should we start doing?:** Developing the mockup
+**What should we start doing?:** Developing the mock-up in code.
 
-**What should we stop doing?:**
+**What should we stop doing?:** Researching about the deployment diagram.
 
 ## Delivery 3
