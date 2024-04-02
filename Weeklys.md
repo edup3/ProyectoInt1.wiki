@@ -256,3 +256,39 @@
 **What should we stop doing?:** Researching about the deployment diagram.
 
 ## Delivery 3
+
+### Week 10
+
+* **Alejandro:**
+
+**What did you do last week?:** 
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+
+* **Eduardo:**
+
+**What did you do last week?:** 
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+
+* **Natalia:**
+
+**What did you do last week?:** 
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+--------------------------------------------------------------------------------
+
+**What should we continue to do?:** 
+
+**What should we start doing?:** 
+
+**What should we stop doing?:** 
