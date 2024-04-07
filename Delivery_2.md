@@ -2,14 +2,17 @@
 
 ### 1.1 Deployment Diagram
 <img width="494" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/1349f1dd-edcd-4f84-9b92-e9d191245f60">
+
 [Diagramas bAImax](https://drive.google.com/file/d/1k9QqLIJ-6_zyATFkBMAa6tg_xt1h7NrL/view?usp=sharing)
 
 ### 1.2 Component Diagram
 <img width="676" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/d18e478f-6d73-42ea-a5e9-1559c60e78b3">
+
 [Diagramas bAImax](https://drive.google.com/file/d/1k9QqLIJ-6_zyATFkBMAa6tg_xt1h7NrL/view?usp=sharing)
 
 ### 1.3 Data Model
 <img width="898" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/1a574a4b-f5fe-4d8e-9d23-5f0aa9e2d5b7">
+
 [Diagramas bAImax](https://drive.google.com/file/d/1k9QqLIJ-6_zyATFkBMAa6tg_xt1h7NrL/view?usp=sharing)
 
 ## 2. Mockups
