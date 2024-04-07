@@ -22,6 +22,7 @@
 [Repository](https://github.com/edup3/ProyectoInt1)
 
 ## 4. Video
+[Video](https://youtu.be/Ujmr7F7nBO8?feature=shared)
 
 ## 5. Project Management
 [Backlog](https://github.com/users/edup3/projects/3/views/1)
