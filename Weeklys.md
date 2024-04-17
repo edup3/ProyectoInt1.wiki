@@ -89,20 +89,7 @@
 
 ### Retrospective
 
-
-**What should we continue to do?:** Practice and do the first delivery.
-
-**What should we start doing?:** Work on the server home page.
-
-**What should we stop doing?:** Define the general idea of the project.
-
-**What should we continue to do?:** Define all functional requirements.
-
-**What should we start doing?:** Define the Delivery's 1 wiki and set an elevator pitch.
-
-**What should we stop doing?:** Modify the product vision.
-
-**What should we continue to do?:** Working on the project wiki and complete the delivery requirements.
+**What should we continue to do?:** Work on the projects wiki and complete the delivery requirements.
 
 **What should we start doing?:** Focus more on the code and do the course on Large Language Models with Semantic Search.
 
@@ -231,29 +218,11 @@
 
 ### Retrospective
 
-**What should we continue to do?:** Working on the front-end workshop.
+**What should we continue to do?:** Continue working on the functionality of the app and testing prototypes.
 
-**What should we start doing?:** Developing back-end functionalities.
+**What should we start doing?:** Developing the mock-up in code, developing back-end functionalities, and researching about what APIs can we use for the chatbot.
 
-**What should we stop doing?:** Fixing the first delivery and workshop.
-
-**What should we continue to do?:**  Testing the prototypes.
-
-**What should we start doing?:** Preparing the delivery 2 and the elevator pitch.
-
-**What should we stop doing?:** Modifying the database diagram.
-
-**What should we continue to do?:** Continue working on the functionality of the app.
-
-**What should we start doing?:** Researching about what APIs can we use for the chatbot
-
-**What should we stop doing?:** Modify the requirements.
-
-**What should we continue to do?:** 
-
-**What should we start doing?:** Developing the mock-up in code.
-
-**What should we stop doing?:** Researching about the deployment diagram.
+**What should we stop doing?:** Researching about the deployment and component diagram.
 
 
 ## Delivery 3
