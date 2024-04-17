@@ -1,0 +1,33 @@
+## 1. Architecture & Data
+
+### 1.1 Deployment Diagram
+
+[Diagramas bAImax](https://drive.google.com/file/d/1k9QqLIJ-6_zyATFkBMAa6tg_xt1h7NrL/view?usp=sharing)
+
+### 1.2 Component Diagram
+
+[Diagramas bAImax](https://drive.google.com/file/d/1k9QqLIJ-6_zyATFkBMAa6tg_xt1h7NrL/view?usp=sharing)
+
+### 1.3 Data Model
+
+[Diagramas bAImax](https://drive.google.com/file/d/1k9QqLIJ-6_zyATFkBMAa6tg_xt1h7NrL/view?usp=sharing)
+
+## 2. Corporate Image
+
+
+## 3. Repository
+[Repository](https://github.com/edup3/ProyectoInt1)
+
+## 4. Video
+
+## 5. Project Management
+
+### 5.1 Backlog
+[Backlog](https://github.com/users/edup3/projects/3/views/1)
+
+### 5.2 Weekly Meetings
+[Weeklys](https://github.com/edup3/ProyectoInt1/wiki/Weeklys)
+
+### 5.3 Retrospective
+[Weeklys](https://github.com/edup3/ProyectoInt1/wiki/Weeklys)
+
