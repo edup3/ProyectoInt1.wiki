@@ -29,5 +29,5 @@
 [Weeklys](https://github.com/edup3/ProyectoInt1/wiki/Weeklys)
 
 ### 5.3 Retrospective
-[Weeklys](https://github.com/edup3/ProyectoInt1/wiki/Weeklys)
+[Retrospective](https://github.com/edup3/ProyectoInt1/wiki/Weeklys)
 
