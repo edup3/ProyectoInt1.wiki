@@ -142,7 +142,7 @@
 
 * **Eduardo:**
 
-**What did you do last week?:** Learn about bootstrap and front-end  development.
+**What did you do last week?:** Learn about bootstrap and front-end development.
 
 **What are you going to do this week?:** Define the style and design of the project.
 
@@ -240,20 +240,20 @@
 
 * **Eduardo:**
 
-**What did you do last week?:** 
+**What did you do last week?:** I worked on the functionality of the chatbot page.
 
-**What are you going to do this week?:** 
+**What are you going to do this week?:** Do workshop 3 in class.
 
-**Are there any obstacles in the way?:** 
+**Are there any obstacles in the way?:** No.
 
 
 * **Natalia:**
 
-**What did you do last week?:** 
+**What did you do last week?:** Last week I worked on the user authentication, login, and register pages. 
 
-**What are you going to do this week?:** 
+**What are you going to do this week?:** Do workshop 3 in class.
 
-**Are there any obstacles in the way?:** 
+**Are there any obstacles in the way?:** No.
 
 ### Week 11
 
@@ -268,20 +268,20 @@
 
 * **Eduardo:**
 
-**What did you do last week?:** 
+**What did you do last week?:** Start workshop 3 in class.
 
-**What are you going to do this week?:** 
+**What are you going to do this week?:** Finish workshop3, and research more about embeddings.
 
-**Are there any obstacles in the way?:** 
+**Are there any obstacles in the way?:** No.
 
 
 * **Natalia:**
 
-**What did you do last week?:** 
+**What did you do last week?:** Start the third workshop.
 
-**What are you going to do this week?:** 
+**What are you going to do this week?:** Finish the third workshop and see how can we implement it in owr project.
 
-**Are there any obstacles in the way?:** 
+**Are there any obstacles in the way?:** No.
 
 ### Week 12
 
@@ -296,20 +296,20 @@
 
 * **Eduardo:**
 
-**What did you do last week?:** 
+**What did you do last week?:** Complete workshop 3.
 
-**What are you going to do this week?:** 
+**What are you going to do this week?:** Continue working on the project and on the third delivery.
 
-**Are there any obstacles in the way?:** 
+**Are there any obstacles in the way?:** No.
 
 
 * **Natalia:**
 
-**What did you do last week?:** 
+**What did you do last week?:** Finished the second part of the third workshop.
 
-**What are you going to do this week?:** 
+**What are you going to do this week?:** Fix any problems with the diagrams and recieve any recomendations given to us on the advisory.
 
-**Are there any obstacles in the way?:** 
+**Are there any obstacles in the way?:** No.
 
 
 ### Retrospective
