@@ -10,6 +10,8 @@
 
 ### 1.3 Data Model
 
+<img width="766" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/bc83bf3e-a0a0-411c-a5fc-86c4dc2e7aac">
+
 [Diagramas bAImax](https://drive.google.com/file/d/1k9QqLIJ-6_zyATFkBMAa6tg_xt1h7NrL/view?usp=sharing)
 
 ## 2. Corporate Image
