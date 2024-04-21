@@ -23,9 +23,13 @@
 
 <img width="702" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/3be76ad4-29f8-470e-8622-20d1740944ca">
 
+
+
 **Fonts:**
 
 Madimi One, Arial, Helvetica, sans-serif.
+
+
 
 **Slogan:**
 
