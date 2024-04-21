@@ -23,18 +23,13 @@
 
 <img width="702" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/3be76ad4-29f8-470e-8622-20d1740944ca">
 
-
-
 **Fonts:**
 
 Madimi One, Arial, Helvetica, sans-serif.
 
-
-
 **Slogan:**
 
 Connecting needs with healthy solutions
-
 
 
 <img width="916" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/3887f640-1c44-45a9-840f-58917b88d4c7">
