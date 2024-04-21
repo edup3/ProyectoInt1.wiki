@@ -46,7 +46,7 @@ Connecting needs with healthy solutions
 [Backlog](https://github.com/users/edup3/projects/3/views/1)
 
 ### 5.2 Weekly Meetings
-[Weeklys](https://github.com/edup3/ProyectoInt1/wiki/Weeklys)
+[Weeklys](https://github.com/edup3/ProyectoInt1/wiki/Weeklys#delivery-3)
 
 ### 5.3 Retrospective
 [Retrospective](https://github.com/edup3/ProyectoInt1/wiki/Weeklys)
