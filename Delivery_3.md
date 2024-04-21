@@ -49,5 +49,5 @@ Connecting needs with healthy solutions
 [Weeklys](https://github.com/edup3/ProyectoInt1/wiki/Weeklys#delivery-3)
 
 ### 5.3 Retrospective
-[Retrospective](https://github.com/edup3/ProyectoInt1/wiki/Weeklys)
+[Retrospective](https://github.com/edup3/ProyectoInt1/wiki/Weeklys#retrospective-2)
 
