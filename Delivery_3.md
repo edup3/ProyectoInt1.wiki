@@ -15,7 +15,11 @@
 [Diagramas bAImax](https://drive.google.com/file/d/1k9QqLIJ-6_zyATFkBMAa6tg_xt1h7NrL/view?usp=sharing)
 
 ## 2. Corporate Image
+**Logo:**
 
+
+**Slogan:**
+Connecting needs with healthy solutions
 
 ## 3. Repository
 [Repository](https://github.com/edup3/ProyectoInt1)
