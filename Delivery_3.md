@@ -16,9 +16,10 @@
 
 ## 2. Corporate Image
 **Logo:**
-
+[[images/bAImaxLogo.png]]
 
 **Slogan:**
+
 Connecting needs with healthy solutions
 
 ## 3. Repository
