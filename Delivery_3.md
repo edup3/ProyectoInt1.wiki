@@ -31,11 +31,11 @@ Madimi One, Arial, Helvetica, sans-serif.
 
 Connecting needs with healthy solutions
 
-## 3. Repository
-[Repository](https://github.com/edup3/ProyectoInt1)
-
 <img width="916" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/3887f640-1c44-45a9-840f-58917b88d4c7">
 
+
+## 3. Repository
+[Repository](https://github.com/edup3/ProyectoInt1)
 
 ## 4. Video
 
