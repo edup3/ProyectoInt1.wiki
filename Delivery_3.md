@@ -16,6 +16,7 @@
 
 ## 2. Corporate Image
 **Logo:**
+
 [[images/bAImaxLogo.png]]
 
 **Slogan:**
