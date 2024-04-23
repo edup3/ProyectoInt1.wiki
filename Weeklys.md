@@ -314,11 +314,11 @@
 
 ### Retrospective
 
-**What should we continue to do?:** 
+**What should we continue to do?:** Continue working on implementing the AI to the project.
 
-**What should we start doing?:** 
+**What should we start doing?:** Start working on other requirements to add more functionality to the app.
 
-**What should we stop doing?:** 
+**What should we stop doing?:** Making tests on the main database and make test databases for each developer to test locally.
 
 
 ## Delivery 4
