@@ -2,8 +2,7 @@
 
 ### 1.1 Deployment Diagram
 
-<img width="508" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/91e245fa-c291-4407-a7c7-0c8f29e647e3">
-
+<img width="798" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/401c1e4c-0d3a-48ed-b188-4823fec798d6">
 Added OS specification for the client computer,and moved database inside django framework.
 
 [Diagramas bAImax](https://drive.google.com/file/d/1k9QqLIJ-6_zyATFkBMAa6tg_xt1h7NrL/view?usp=sharing)
