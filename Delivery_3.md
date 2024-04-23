@@ -2,6 +2,8 @@
 
 ### 1.1 Deployment Diagram
 
+Added OS specification for the client computer,and moved database inside django framework 
+
 [Diagramas bAImax](https://drive.google.com/file/d/1k9QqLIJ-6_zyATFkBMAa6tg_xt1h7NrL/view?usp=sharing)
 
 ### 1.2 Component Diagram
