@@ -229,13 +229,13 @@
 
 ### Week 10
 
-* **Alejandro:**
+* **Alejandro:** 
 
-**What did you do last week?:** 
+**What did you do last week?:** Work began on a general feedback system for the application.
 
-**What are you going to do this week?:** 
+**What are you going to do this week?:**  Implement feedback scheme in a branch.
 
-**Are there any obstacles in the way?:** 
+**Are there any obstacles in the way?:** No.
 
 
 * **Eduardo:**
@@ -259,11 +259,11 @@
 
 * **Alejandro:**
 
-**What did you do last week?:** 
+**What did you do last week?:** The feedback scheme was implemented in a branch.
 
-**What are you going to do this week?:** 
+**What are you going to do this week?:** Investigate the Gemini API and define if it is necessary to migrate the AI component.
 
-**Are there any obstacles in the way?:** 
+**Are there any obstacles in the way?:** The tool is very new so there is not as much support material as with GPT.
 
 
 * **Eduardo:**
@@ -287,11 +287,11 @@
 
 * **Alejandro:**
 
-**What did you do last week?:** 
+**What did you do last week?:** It was determined that the migration to Gemini was not necessary.
 
-**What are you going to do this week?:** 
+**What are you going to do this week?:** Create the code to generate the embeddings from the users' response and return the result.
 
-**Are there any obstacles in the way?:** 
+**Are there any obstacles in the way?:** it is necessary to adjust the code and understand the structure of the components.
 
 
 * **Eduardo:**
@@ -307,7 +307,7 @@
 
 **What did you do last week?:** Finished the second part of the third workshop.
 
-**What are you going to do this week?:** Fix any problems with the diagrams and recieve any recomendations given to us on the advisory.
+**What are you going to do this week?:** Fix any problems with the diagrams and receive any recommendations given to us on the advisory.
 
 **Are there any obstacles in the way?:** No.
 
