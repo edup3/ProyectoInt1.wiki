@@ -10,7 +10,7 @@ Added OS specification for the client computer,and moved database inside django 
 
 ### 1.2 Component Diagram
 
-<img width="884" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/4a8d873a-623c-4e67-93b7-1d20b6ddcda3">
+<img width="920" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/d84a4a94-3e37-420d-bf45-7183747b0d07">
 
 Added requirements and some components to the diagram. (Changes in blue).
 
