@@ -47,6 +47,7 @@ Connecting needs with healthy solutions
 [Repository](https://github.com/edup3/ProyectoInt1)
 
 ## 4. Video
+[Video](https://youtu.be/US6TYjfC5Qo?feature=shared)
 
 ## 5. Project Management
 
