@@ -322,3 +322,98 @@
 
 
 ## Delivery 4
+
+### Week 13
+
+* **Alejandro:**
+
+**What did you do last week?:**
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+
+* **Eduardo:**
+
+**What did you do last week?:** 
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+
+* **Natalia:**
+
+**What did you do last week?:** 
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+
+### Week 14
+
+* **Alejandro:**
+
+**What did you do last week?:**
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+
+* **Eduardo:**
+
+**What did you do last week?:** 
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+
+* **Natalia:**
+
+**What did you do last week?:** 
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+
+### Week 15
+
+* **Alejandro:**
+
+**What did you do last week?:**
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+
+* **Eduardo:**
+
+**What did you do last week?:** 
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+
+* **Natalia:**
+
+**What did you do last week?:** 
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+
+### Retrospective
+
+**What should we continue to do?:** 
+
+**What should we start doing?:** 
+
+**What should we stop doing?:** 
