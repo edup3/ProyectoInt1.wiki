@@ -28,8 +28,8 @@
 
 ### 8.2 Weekly Meetings
 
-[Weeklys](https://github.com/edup3/ProyectoInt1/wiki/_new)
+[Weeklys](https://github.com/edup3/ProyectoInt1/wiki/Weeklys#delivery-4)
 
 ### 8.3 Retrospective
 
-[Retrospective](https://github.com/edup3/ProyectoInt1/wiki/_new)
+[Retrospective](https://github.com/edup3/ProyectoInt1/wiki/Weeklys#retrospective-3)
