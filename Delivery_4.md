@@ -23,9 +23,21 @@
 
 ### 3.1. Deployment View
 
+<img width="822" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/485951b2-437f-4494-85da-e174e363c8d2">
+
+[Diagramas bAImax](https://drive.google.com/file/d/1k9QqLIJ-6_zyATFkBMAa6tg_xt1h7NrL/view?usp=sharing)
+
 ### 3.2 Implementation View
 
+<img width="800" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/7316a125-4d5d-45c3-a814-06bba2cfcab4">
+
+[Diagramas bAImax](https://drive.google.com/file/d/1k9QqLIJ-6_zyATFkBMAa6tg_xt1h7NrL/view?usp=sharing)
+
 ### 3.3 Data Model
+
+<img width="766" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/bc83bf3e-a0a0-411c-a5fc-86c4dc2e7aac">
+
+[Diagramas bAImax](https://drive.google.com/file/d/1k9QqLIJ-6_zyATFkBMAa6tg_xt1h7NrL/view?usp=sharing)
 
 ## 4. Usability Analysis
 
