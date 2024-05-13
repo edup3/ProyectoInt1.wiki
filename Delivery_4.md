@@ -1,6 +1,6 @@
 ## 1. Project Requirements
 
-| Column 1 | Column 2 | Column 3 |
+| Requirement ID | Requirement | Developed |
 |----------|----------|----------|
 | Row 1    | Cell 2   | Cell 3   |
 | Row 2    | Cell 5   | Cell 6   |
