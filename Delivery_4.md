@@ -9,7 +9,7 @@
 | FR05           | Users should be able review historical health assessments and recommendations.                                         | Yes         |
 | FR06           | The system should incorporate accessibility features so that users with disabilities can use it.                       | Yes         |
 | FR07           | The system must provide  guidance to users during the symptom input process, ensuring clarity and understanding.       | Yes         |
-| FR08           | The system should help users schedule appointments with doctors based on their diagnosis.                              | Yes         |
+| FR08           | The system should help users schedule appointments with doctors based on their diagnosis.                              | No          |
 | FR09           | The system should provide users with personalized health education content based on their diagnosis.                   | Yes         |
 | FR10           | The system must integrate with emergency services, allowing users to quickly access emergency assistance when needed.  | Yes         |
 | FR11           | The system should include a feedback mechanism, allowing users to provide comments on the accuracy of the diagnosis.   | No          |
