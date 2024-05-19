@@ -41,6 +41,14 @@
 
 ## 4. Usability Analysis
 
+| Comment/Observation | Possible Improvement Action                                                                        | Improvement Implementation |
+|:-------------------:|----------------------------------------------------------------------------------------------------|:--------------------------:|
+|               |                |         |
+|      |               |       |
+|           |                                             |      |
+|         |                                       |      |
+|            |                                         |       |
+
 ## 5. Future Work
 
 ## 6. Repository
