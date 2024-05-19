@@ -19,7 +19,7 @@
 
 ## 2. Infographic
 
-[bAImax Infographic](https://www.canva.com/design/DAGFtV8cYGA/f6OF7-l0iaiqbLGhyJVU9A/edit utm_content=DAGFtV8cYGA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+[bAImax Infographic](https://www.canva.com/design/DAGFtV8cYGA/f6OF7-l0iaiqbLGhyJVU9A/edit?utm_content=DAGFtV8cYGA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ## 3. System Design
 
