@@ -19,6 +19,12 @@
 
 ## 2. Infographic
 
+<img width="466" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/f2ac6f61-47da-4c6b-8d33-bb03a7289972">
+
+<img width="468" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/760f09c2-a325-47a8-a66c-f5a0272f7085">
+
+<img width="466" alt="image" src="https://github.com/edup3/ProyectoInt1/assets/141079441/c776d771-6dec-4772-aecf-a317549dab8a">
+
 [bAImax Infographic](https://www.canva.com/design/DAGFtV8cYGA/f6OF7-l0iaiqbLGhyJVU9A/edit?utm_content=DAGFtV8cYGA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ## 3. System Design
