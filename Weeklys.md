@@ -410,6 +410,35 @@
 **Are there any obstacles in the way?:** 
 
 
+### Week 16
+
+* **Alejandro:**
+
+**What did you do last week?:**
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+
+* **Eduardo:**
+
+**What did you do last week?:** 
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+
+* **Natalia:**
+
+**What did you do last week?:** 
+
+**What are you going to do this week?:** 
+
+**Are there any obstacles in the way?:** 
+
+
 ### Retrospective
 
 **What should we continue to do?:** 
