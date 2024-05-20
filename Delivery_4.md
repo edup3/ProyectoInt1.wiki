@@ -49,13 +49,12 @@
 
 ## 4. Usability Analysis
 
-| Comment/Observation | Possible Improvement Action                                                                        | Improvement Implementation |
-|:-------------------:|----------------------------------------------------------------------------------------------------|:--------------------------:|
-|               |                |         |
-|      |               |       |
-|           |                                             |      |
-|         |                                       |      |
-|            |                                         |       |
+| Comment/Observation                                     | Possible Improvement Action       | Improvement Implementation |
+|:-------------------------------------------------------:|-----------------------------------|:--------------------------:|
+| Change the color of the text input in the chatbot page. | Change the color.                 | Yes                        |
+| More guidance in the landing page.                      | Add a big get started button.     | Yes                        |
+| Button to end conversation with the chatbot.            | Add the button.                   | No                         |
+| Add titles for each of the conversations with bAImax.   | Add as a title the first message. | Yes                        |
 
 ## 5. Future Work
 
