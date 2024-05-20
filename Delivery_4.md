@@ -58,7 +58,7 @@
 
 ## 5. Future Work
 
-We would like to implement the appointment scheduling and make the conversation with the chatbot easier.
+We would like to implement the appointment scheduling, make the conversations with the chatbot easier, and implement a user feedback form so that we know what ese can we change to make our app better.
 
 ## 6. Repository
 
