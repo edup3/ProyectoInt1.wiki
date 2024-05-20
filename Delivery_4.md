@@ -58,6 +58,8 @@
 
 ## 5. Future Work
 
+We would like to implement the appointment scheduling and make the conversation with the chatbot easier.
+
 ## 6. Repository
 
 [Repository](https://github.com/edup3/ProyectoInt1)
