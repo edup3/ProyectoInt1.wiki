@@ -347,7 +347,7 @@
 
 **What did you do last week?:** Fixed the diagrams for the delivery 3
 
-**What are you going to do this week?:** Present the proyect to the class
+**What are you going to do this week?:** Present the project to the class
 
 **Are there any obstacles in the way?:** There were little advancements between delivery 2 and 3.
 
@@ -365,7 +365,7 @@
 
 * **Eduardo:**
 
-**What did you do last week?:** Presented and continued to work in the proyect.
+**What did you do last week?:** Presented and continued to work in the project.
 
 **What are you going to do this week?:** Work on workshop 4.
 
@@ -374,9 +374,9 @@
 
 * **Natalia:**
 
-**What did you do last week?:** Presented the proyect to the class.
+**What did you do last week?:** Presented the project to the class.
 
-**What are you going to do this week?:** Learn how to deploy our proyect with workshop 4.
+**What are you going to do this week?:** Learn how to deploy our project with workshop 4.
 
 **Are there any obstacles in the way?:** No.
 
@@ -403,7 +403,7 @@
 
 * **Natalia:**
 
-**What did you do last week?:** Try to deploy our proyect with what we learned in workshop 4.
+**What did you do last week?:** Try to deploy our project with what we learned in workshop 4.
 
 **What are you going to do this week?:** Look for solutions to a problem with the deployment.
 
@@ -423,7 +423,7 @@
 
 * **Eduardo:**
 
-**What did you do last week?:** Worked on features for the proyect.
+**What did you do last week?:** Worked on features for the project.
 
 **What are you going to do this week?:** Work on fixing the info shown of the chats.
 
