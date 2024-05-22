@@ -270,7 +270,7 @@
 
 **What did you do last week?:** Start workshop 3 in class.
 
-**What are you going to do this week?:** Finish workshop3, and research more about embeddings.
+**What are you going to do this week?:** Finish workshop3, and research more about embedding.
 
 **Are there any obstacles in the way?:** No.
 
@@ -279,7 +279,7 @@
 
 **What did you do last week?:** Start the third workshop.
 
-**What are you going to do this week?:** Finish the third workshop and see how can we implement it in owr project.
+**What are you going to do this week?:** Finish the third workshop and see how can we implement it in our project.
 
 **Are there any obstacles in the way?:** No.
 
@@ -289,7 +289,7 @@
 
 **What did you do last week?:** It was determined that the migration to Gemini was not necessary.
 
-**What are you going to do this week?:** Create the code to generate the embeddings from the users' response and return the result.
+**What are you going to do this week?:** Create the code to generate the embedding from the users' response and return the result.
 
 **Are there any obstacles in the way?:** it is necessary to adjust the code and understand the structure of the components.
 
@@ -327,27 +327,27 @@
 
 * **Alejandro:**
 
-**What did you do last week?:**
+**What did you do last week?:** Finished delivery 3 implementations.
 
-**What are you going to do this week?:** 
+**What are you going to do this week?:** Fix history issue in language model.
 
-**Are there any obstacles in the way?:** 
+**Are there any obstacles in the way?:** No.
 
 
 * **Eduardo:**
 
-**What did you do last week?:** Finished the last details to present the delivery 3
+**What did you do last week?:** Finished the last details to present the delivery 3.
 
-**What are you going to do this week?:** Present delivery 3 to the class
+**What are you going to do this week?:** Present delivery 3 to the class.
 
 **Are there any obstacles in the way?:** There were little advancements between delivery 2 and 3.
 
 
 * **Natalia:**
 
-**What did you do last week?:** Fixed the diagrams for the delivery 3
+**What did you do last week?:** Fixed the diagrams for the delivery 3.
 
-**What are you going to do this week?:** Present the project to the class
+**What are you going to do this week?:** Present the project to the class.
 
 **Are there any obstacles in the way?:** There were little advancements between delivery 2 and 3.
 
@@ -356,11 +356,11 @@
 
 * **Alejandro:**
 
-**What did you do last week?:**
+**What did you do last week?:** Worked on the language model data query.
 
-**What are you going to do this week?:** 
+**What are you going to do this week?:** Test the data query from a model prompt in the form of a function.
 
-**Are there any obstacles in the way?:** 
+**Are there any obstacles in the way?:** Lack of advancements on this between delivery 2 and 3.
 
 
 * **Eduardo:**
@@ -385,16 +385,16 @@
 
 * **Alejandro:**
 
-**What did you do last week?:**
+**What did you do last week?:** Tested data fetch with AI and embedding.
 
-**What are you going to do this week?:** 
+**What are you going to do this week?:** Implement function calling in the chat bot.
 
-**Are there any obstacles in the way?:** 
+**Are there any obstacles in the way?:** The lack of documentation in this regard, most of the related guides are the same.
 
 
 * **Eduardo:**
 
-**What did you do last week?:** Learn how to deploy a proyect.
+**What did you do last week?:** Learn how to deploy a project.
 
 **What are you going to do this week?:** Continue to work on new features.
 
@@ -407,18 +407,18 @@
 
 **What are you going to do this week?:** Look for solutions to a problem with the deployment.
 
-**Are there any obstacles in the way?:** We had problems with uploading our api key.
+**Are there any obstacles in the way?:** We had problems with uploading our API key.
 
 
 ### Week 16
 
 * **Alejandro:**
 
-**What did you do last week?:**
+**What did you do last week?:** Function calling was implemented within the chat bot.
 
-**What are you going to do this week?:** 
+**What are you going to do this week?:** Multiple function calling.
 
-**Are there any obstacles in the way?:** 
+**Are there any obstacles in the way?:** Lack of documentation about the topic.
 
 
 * **Eduardo:**
@@ -432,7 +432,7 @@
 
 * **Natalia:**
 
-**What did you do last week?:** Fix the problem with the api key.
+**What did you do last week?:** Fix the problem with the API key.
 
 **What are you going to do this week?:** Work on an emergency call feature.
 
