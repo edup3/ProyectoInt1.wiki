@@ -66,6 +66,8 @@ We would like to implement the appointment scheduling, make the conversations wi
 
 ## 7. Video
 
+[Video](https://youtu.be/vFl5ZxCiklo?feature=shared)
+
 ## 8. Project Management
 
 ### 8.1 Backlog
